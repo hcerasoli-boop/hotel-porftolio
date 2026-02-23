@@ -1,5 +1,5 @@
 "use client";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 
 interface TextRevealProps {
     children: string;
@@ -10,7 +10,7 @@ export default function TextReveal({ children, delay = 0 }: TextRevealProps) {
     // Simple word split, for production use split-type for line wrapping
     const words = children.split(" ");
 
-    const container = {
+    const container: Variants = {
         hidden: { opacity: 0 },
         visible: (i = 1) => ({
             opacity: 1,
@@ -18,7 +18,7 @@ export default function TextReveal({ children, delay = 0 }: TextRevealProps) {
         }),
     };
 
-    const child = {
+    const child: Variants = {
         visible: {
             y: 0,
             opacity: 1,
