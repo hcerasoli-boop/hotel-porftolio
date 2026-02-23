@@ -1,0 +1,79 @@
+local_backend: true
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/images"
+public_folder: "/images"
+
+collections:
+  - name: "pages"
+    label: "Pages"
+    files:
+      - file: "src/content/home.json"
+        label: "Home Page Copy & Images"
+        name: "home"
+        fields:
+          # --- HERO SECTION ---
+          - label: "Hero Section"
+            name: "hero"
+            widget: "object"
+            fields:
+              - {label: "Title Part 1", name: "titlePart1", widget: "string"}
+              - {label: "Title Highlight (Italic)", name: "titleHighlight", widget: "string"}
+              - {label: "Subtitle Part 1", name: "subtitlePart1", widget: "string"}
+              - {label: "Subtitle Part 2", name: "subtitlePart2", widget: "string"}
+              - {label: "Background Image", name: "backgroundImage", widget: "image"}
+              
+          # --- INTRO SECTION ---
+          - label: "Intro Section"
+            name: "intro"
+            widget: "object"
+            fields:
+              - {label: "Subtitle", name: "subtitle", widget: "string"}
+              - {label: "Text Line 1", name: "textLine1", widget: "string"}
+              - {label: "Text Line 2", name: "textLine2", widget: "string"}
+              - {label: "Text Line 3", name: "textLine3", widget: "string"}
+              - {label: "Text Line 4", name: "textLine4", widget: "string"}
+
+          # --- ROOMS GALLERY ---
+          - label: "Rooms Gallery"
+            name: "rooms"
+            widget: "list"
+            fields:
+              - {label: "Room Name", name: "name", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+              - {label: "Guests Text", name: "guests", widget: "string"}
+              - {label: "View Text", name: "view", widget: "string"}
+              - {label: "Feature Text", name: "feature", widget: "string"}
+
+          # --- STILLNESS SECTION ---
+          - label: "Stillness Section"
+            name: "stillness"
+            widget: "object"
+            fields:
+              - {label: "Subtitle", name: "subtitle", widget: "string"}
+              - {label: "Title Part 1", name: "titlePart1", widget: "string"}
+              - {label: "Title Highlight", name: "titleHighlight", widget: "string"}
+              - {label: "Paragraph 1", name: "description1", widget: "text"}
+              - {label: "Paragraph 2", name: "description2", widget: "text"}
+              - {label: "Button Text", name: "buttonText", widget: "string"}
+              - {label: "Image", name: "image", widget: "image"}
+
+          # --- LOCATION SECTION ---
+          - label: "Location Map"
+            name: "location"
+            widget: "object"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Background Image", name: "backgroundImage", widget: "image"}
+
+          # --- FOOTER SECTION ---
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Brand Subtitle", name: "brandSubtitle", widget: "text"}
+              - {label: "Background Image", name: "backgroundImage", widget: "image"}

@@ -1,0 +1,55 @@
+{
+    "hero": {
+        "titlePart1": "A Private Hideaway",
+        "titleHighlight": "Heart of Bali",
+        "subtitlePart1": "Crafted for those who seek more than a journey",
+        "subtitlePart2": "— a return to stillness.",
+        "backgroundImage": "/images/hero-pool.jpg"
+    },
+    "intro": {
+        "subtitle": "Villa Amara Pradi",
+        "textLine1": "Hidden within the emerald embrace of Ubud, an architectural refuge for travelers chasing quiet elegance, balance, and warmth. A place where each dawn brings renewal — and every breath feels free."
+    },
+    "rooms": [
+        {
+            "name": "The Waterfall Pavilion",
+            "image": "/images/arch-room-1.jpg",
+            "guests": "2 GUESTS",
+            "view": "JUNGLE VIEW",
+            "feature": "OUTDOOR BATH"
+        },
+        {
+            "name": "The Ocean Villa",
+            "image": "/images/arch-room-2.jpg",
+            "guests": "4 GUESTS",
+            "view": "OCEAN VIEW",
+            "feature": "PLUNGE POOL"
+        },
+        {
+            "name": "The Sanctuary",
+            "image": "/images/arch-room-3.jpg",
+            "guests": "6 GUESTS",
+            "view": "YOU ALONE",
+            "feature": "OUTDOOR BATH"
+        }
+    ],
+    "stillness": {
+        "subtitle": "FEEL",
+        "titlePart1": "A space shaped for",
+        "titleHighlight": "tranquility",
+        "description1": "Tucked into the vibrant tropical canopy of the island, Villa Amara Pradi was envisioned as a private refuge for those who chase quiet elegance, intentional design, and days that drift effortlessly.",
+        "description2": "Every element — from the native teak we shaped to the morning sun that warms your terrace — is sculpted to bring you back to your center.",
+        "buttonText": "About Us",
+        "image": "/images/stillness-garden.jpg"
+    },
+    "location": {
+        "title": "Just far enough.",
+        "description": "45 minutes from Denpasar. 15 minutes from Ubud center. Hidden at the edge of the Tegalalang rice terraces.",
+        "backgroundImage": "/images/location-map-bg.jpg"
+    },
+    "footer": {
+        "title": "Escape to stillness.",
+        "backgroundImage": "/images/footer-bg.jpg",
+        "brandSubtitle": "A boutique sanctuary hidden deep within the Tegalalang jungle, crafted for those who seek quiet beauty."
+    }
+}
